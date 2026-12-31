@@ -91,7 +91,7 @@ namespace WinFormsApp1
                 if (audioStream != null)
                 {
                     SoundPlayer player = new SoundPlayer(audioStream);
-                    player.Play();
+                    player.PlayLooping();
                 }
             }
             catch (Exception ex)
