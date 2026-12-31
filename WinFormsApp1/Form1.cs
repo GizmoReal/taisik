@@ -91,7 +91,7 @@ namespace WinFormsApp1
                 if (audioStream != null)
                 {
                     SoundPlayer player = new SoundPlayer(audioStream);
-                    player.Play(); // Для повтора по кругу замените на player.PlayLooping();
+                    player.Play();
                 }
             }
             catch (Exception ex)
